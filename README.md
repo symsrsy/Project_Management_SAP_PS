@@ -103,4 +103,3 @@ Computer Engineer
 
 - Website: https://sirabizde.com
 - LinkedIn: https://linkedin.com/in/seymanursarisoy
-- GitHub: https://github.com/symsrsy
